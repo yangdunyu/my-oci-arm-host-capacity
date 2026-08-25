@@ -1,3 +1,5 @@
+
+
 # Resolving Oracle Cloud "Out of Capacity" issue
 
 This repository contains Terraform configurations and scripts to automate the provisioning of ARM-based instances on Oracle Cloud Infrastructure (OCI).
@@ -32,7 +34,7 @@ The overall process is simple and consists of just three steps:
 1. Clone this repository to your machine:
    ```bash
    git clone https://github.com/yangdunyu/my-oci-arm-host-capacity.git
-   cd my-oci-host-capcity
+   cd my-oci-arm-host-capacity/my-oci-host-capcity
    ```
 
 2. Configure the `terraform.tfvars` file with your OCI credentials and instance settings (detailed below)
@@ -143,9 +145,3 @@ If you exceed the Always Free ARM capacity (a total of 4 OCPUs and 24 GB of RAM)
 
 ## Test Outcome
 The Python script performs efficiently on **Windows 10 and later versions**, as well as on **Ubuntu 20.04 and newer**. It is compatible with **Terraform version 1.11.4** and **OCI Provider version 6.35.0**.
-
-
-
-
-
-
